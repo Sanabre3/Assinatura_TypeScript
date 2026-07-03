@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    /* Ambiente e módulos — alinhados ao runtime do Node moderno,
+       que executa TypeScript diretamente via "type stripping". */
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ES2022"],
+    "types": ["node"],
+
+    /* Permite importar arquivos ".ts" (como o Node faz) e usa o tsc
+       apenas como verificador de tipos, sem gerar JavaScript. */
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "verbatimModuleSyntax": true,
+
+    /* Rigor máximo de tipagem — o ponto central do exercício. */
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitReturns": true,
+    "exactOptionalPropertyTypes": true,
+
+    /* Qualidade geral. */
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src/**/*.ts"]
+}

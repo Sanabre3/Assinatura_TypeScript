@@ -1,0 +1,24 @@
+{
+  "name": "exercicio_typescript",
+  "version": "1.0.0",
+  "description": "Exercício de TypeScript: funções tipadas de multiplicação e saudação.",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "demo": "node --experimental-strip-types src/demo.ts",
+    "start": "npm run demo",
+    "test": "node --experimental-strip-types --test src/functions.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "typescript",
+    "tipagem",
+    "exercicio"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^26.1.0",
+    "typescript": "^5.5.0"
+  }
+}
